@@ -1,4 +1,4 @@
-/* Promo Filter site: one stylesheet, light + dark, no dependencies. */
+/* PromoFree site: one stylesheet, light + dark, no dependencies. */
 :root {
   --brand: #17a34a;
   --brand-strong: #0f7a37;
@@ -83,7 +83,7 @@ a:hover { text-decoration-thickness: 2px; }
 
 .shot { margin: 48px auto 0; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); border: 1px solid var(--border); max-width: min(960px, 100%); }
 
-.section { padding: 64px 0 0; }
+.section { padding-top: 64px; } /* top only: keep .wrap's side gutter */
 .section h2 { font-size: clamp(26px, 4vw, 34px); letter-spacing: -.01em; margin: 0 0 8px; text-align: center; }
 .section .lead { text-align: center; color: var(--fg-muted); margin: 0 auto 32px; max-width: 600px; }
 
@@ -94,7 +94,7 @@ a:hover { text-decoration-thickness: 2px; }
 .card .icon { width: 40px; height: 40px; border-radius: 10px; background: var(--brand-soft); color: var(--brand-strong); display: grid; place-items: center; margin-bottom: 14px; }
 .card .icon svg { width: 22px; height: 22px; }
 
-.gallery { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+.gallery { display: grid; gap: 28px 20px; grid-template-columns: repeat(auto-fit, minmax(max(300px, 40%), 1fr)); } /* two columns at most */
 .gallery figure { margin: 0; }
 .gallery img { border-radius: 12px; border: 1px solid var(--border); box-shadow: var(--shadow); }
 .gallery figcaption { font-size: 14px; color: var(--fg-muted); margin-top: 10px; text-align: center; }

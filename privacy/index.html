@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy Policy · Promo Filter for WhatsApp Web</title>
-  <meta name="description" content="What Promo Filter reads, what it sends to its server, and how to delete your data.">
+  <title>Privacy Policy · PromoFree for WhatsApp Web</title>
+  <meta name="description" content="What PromoFree reads, what it sends to its server, and how to delete your data.">
   <link rel="icon" type="image/png" href="../assets/icon-48.png">
   <link rel="stylesheet" href="../assets/styles.css">
 </head>
@@ -12,7 +12,7 @@
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="../"><img src="../assets/icon-48.png" alt="" width="32" height="32">Promo Filter</a>
+      <a class="brand" href="../"><img src="../assets/icon-48.png" alt="" width="32" height="32">PromoFree</a>
       <nav class="nav" aria-label="Main">
         <a href="../">Home</a>
         <a href="./" aria-current="page">Privacy</a>
@@ -23,19 +23,19 @@
   <main id="main" class="wrap">
     <article class="doc prose">
       <h1>Privacy Policy</h1>
-      <p class="updated">Promo Filter for WhatsApp Web · Last updated 25 November 2026</p>
+      <p class="updated">PromoFree for WhatsApp Web · Last updated 17 December 2026</p>
 
-      <p>Promo Filter is a browser extension that sorts your WhatsApp Web chat list into Chats, Groups and Promotions tabs. This policy explains what information the extension handles, what it sends to our server, and how to delete it.</p>
+      <p>PromoFree is a browser extension for WhatsApp Web. It keeps two WhatsApp lists, PromoFree and Chats, free of promotional and business chats. This policy explains what information the extension handles, what it sends to our server, and how to delete it.</p>
 
       <section class="summary" aria-labelledby="short">
         <h2 id="short">The short version</h2>
         <ul>
-          <li>Your <strong>messages never leave your browser</strong>. The extension reads them on your computer to sort your chats, and never uploads them.</li>
+          <li>The extension reads your <strong>messages only inside your browser</strong>, to tell promotions from personal chats. It never uploads them.</li>
           <li>To use the extension you <strong>sign in with Google</strong>. We receive your name, email address and profile picture from Google.</li>
           <li>When you choose <strong>“Mark as promotion”</strong> or <strong>“Not a promotion”</strong> on a chat, that chat’s <strong>phone number</strong> and your choice are saved on our server, linked to your account.</li>
           <li>Numbers that <strong>3 or more users</strong> marked as promotions are shared with every signed-in user as a community spam list, <strong>without saying who marked them</strong>.</li>
           <li>No advertising, no analytics, no tracking. Nothing is sold.</li>
-          <li>The extension never sends messages or changes anything in your WhatsApp account.</li>
+          <li>The extension <strong>creates two lists in your WhatsApp account</strong> (PromoFree and Chats) and adds or removes chats in them. It never sends messages, and never archives, mutes, blocks or deletes your chats.</li>
         </ul>
       </section>
 
@@ -44,6 +44,7 @@
         <ol>
           <li><a href="#read">What is read in your browser</a></li>
           <li><a href="#account">Your account</a></li>
+          <li><a href="#lists">The lists in your WhatsApp account</a></li>
           <li><a href="#marks">Chats you mark</a></li>
           <li><a href="#community">The community spam list</a></li>
           <li><a href="#local">What is saved in your browser</a></li>
@@ -55,14 +56,15 @@
         </ol>
       </nav>
 
-      <h2 id="read">1. What the extension reads in your browser (never sent)</h2>
+      <h2 id="read">1. What the extension reads in your browser (never sent to us)</h2>
       <p>While web.whatsapp.com is open, the extension reads, <strong>inside your browser only</strong>:</p>
       <ul>
         <li>your chat list: chat names, phone numbers, profile photos, unread counts, and pinned, archived and status information,</li>
-        <li>recent messages of each chat, to show a preview and to decide whether the chat looks promotional (for example offers, discount codes or KYC messages).</li>
+        <li>the names of your WhatsApp lists and which chats are in them,</li>
+        <li>recent messages of each chat, to decide whether the chat looks promotional (for example offers, discount codes or KYC messages).</li>
       </ul>
-      <p>This is used only to draw the sorted chat list on your screen. It stays in the tab’s memory, is gone when you close or reload the tab, and is <strong>never sent to our server or anyone else</strong>. Message text, chat names and your contact list are never uploaded.</p>
-      <p>Profile photos are loaded from WhatsApp’s own servers, the same way WhatsApp Web loads them.</p>
+      <p>For numbers you haven’t saved, the extension may ask WhatsApp Web to load the chat’s recent messages in the background. WhatsApp loads them from its own servers, as it does when you scroll up in a chat. This does not open the chat or mark it as read.</p>
+      <p>This information is used only to decide which chats belong in your lists. Message text is not saved and is gone when you close or reload the tab. A few facts about each chat are saved in your browser (see section 6). Message text, chat names and your contact list are <strong>never sent to our server</strong>.</p>
 
       <h2 id="account">2. Your account (sent to our server)</h2>
       <p>Signing in is required to use the extension. When you sign in with Google, Google shares with us:</p>
@@ -72,7 +74,12 @@
       </ul>
       <p>We use these only to create your account, show who is signed in, and link your choices to you. We do not access your Gmail, contacts, Drive or any other Google data.</p>
 
-      <h2 id="marks">3. Chats you mark (sent to our server)</h2>
+      <h2 id="lists">3. The lists in your WhatsApp account</h2>
+      <p>The extension creates two lists in your WhatsApp account, <strong>PromoFree</strong> and <strong>Chats</strong>, and adds or removes chats as they change. If you already have a list with one of these names, the extension uses that list. You can switch the Chats list off in the extension’s popup.</p>
+      <p>These changes are made through WhatsApp Web itself, so WhatsApp handles them like any list you make. <strong>WhatsApp syncs your lists</strong>, so they also appear on your phone. The extension updates them only while WhatsApp Web is open in your browser. Our server is not told which chats are in your lists.</p>
+      <p>If you switch the extension off, sign out or uninstall it, it stops updating the lists but does not delete them. You can delete them in WhatsApp at any time. Deleting a list does not delete the chats in it.</p>
+
+      <h2 id="marks">4. Chats you mark (sent to our server)</h2>
       <p>When you pick <strong>“Mark as promotion”</strong> or <strong>“Not a promotion”</strong> in a chat’s menu, the extension sends to our server:</p>
       <ul>
         <li>that chat’s <strong>phone number</strong> (for example +919876543210),</li>
@@ -83,21 +90,22 @@
       <p>Group chats, and chats where WhatsApp hides the phone number, are <strong>never sent</strong>. Your choice for them is saved only in your browser.</p>
       <p><strong>Free version limit:</strong> a free account can mark up to 5 numbers as promotions. The server counts your marks to apply this limit.</p>
 
-      <h2 id="community">4. The community spam list</h2>
-      <p>Our server combines everyone’s choices. A number that <strong>3 or more users</strong> marked as a promotion goes on a shared list, together with how many users marked it. Every signed-in user receives this list, so those chats move to Promotions for them automatically.</p>
+      <h2 id="community">5. The community spam list</h2>
+      <p>Our server combines everyone’s choices. A number that <strong>3 or more users</strong> marked as a promotion goes on a shared list, together with how many users marked it. Every signed-in user receives this list, so unsaved chats with those numbers are left out of their lists automatically.</p>
       <p>The list contains <strong>only phone numbers and vote counts</strong>. It never shows which users marked a number. Your own choices are visible only to you.</p>
 
-      <h2 id="local">5. What is saved in your browser</h2>
+      <h2 id="local">6. What is saved in your browser</h2>
       <p>The extension uses Chrome’s built-in extension storage, on this computer only, for:</p>
       <ul>
-        <li>your settings (filter on or off, smart detection on or off),</li>
-        <li>the chats you moved by hand (their WhatsApp ID, which can include the phone number, and their display name),</li>
+        <li>your settings (filter, smart detection and Chats list on or off),</li>
+        <li>the chats you marked, added or removed by hand (their WhatsApp ID, which can include the phone number, and their display name),</li>
         <li>your sign-in session (access tokens, your name, email and profile picture),</li>
-        <li>a copy of your own choices and of the community spam list, so the chat list loads quickly.</li>
+        <li>a copy of your own choices and of the community spam list, so your lists are ready quickly,</li>
+        <li>for each chat, its WhatsApp ID (which can include the phone number), whether it belongs in your PromoFree list, whether it looked like a business and why, and when its recent messages were last checked. Message text is not saved.</li>
       </ul>
-      <p>Signing out deletes the sign-in session and both copies. Uninstalling the extension deletes everything in this storage.</p>
+      <p>Signing out deletes the sign-in session, both copies and the saved facts about each chat. Your settings and the chats you marked by hand stay until you uninstall. Uninstalling the extension deletes everything in this storage.</p>
 
-      <h2 id="providers">6. Service providers</h2>
+      <h2 id="providers">7. Service providers</h2>
       <div class="table-scroll">
         <table>
           <thead><tr><th scope="col">Provider</th><th scope="col">What it does</th></tr></thead>
@@ -109,7 +117,7 @@
       </div>
       <p>All communication with these services uses an encrypted connection (HTTPS).</p>
 
-      <h2 id="never">7. What we never do</h2>
+      <h2 id="never">8. What we never do</h2>
       <ul>
         <li>We never upload your messages, chat names or contact list.</li>
         <li>We never sell or rent your data, and never use it for advertising.</li>
@@ -118,18 +126,19 @@
         <li>The extension never sends WhatsApp messages and never archives, mutes, blocks or deletes anything on its own. Menu items like Archive or Delete belong to WhatsApp and run only when you pick them.</li>
       </ul>
 
-      <h2 id="delete">8. How long we keep data, and how to delete it</h2>
+      <h2 id="delete">9. How long we keep data, and how to delete it</h2>
       <ul>
         <li><strong>One choice:</strong> use Undo after marking, or mark the chat the other way. Undo deletes the choice from the server.</li>
-        <li><strong>Everything in this browser:</strong> sign out, or uninstall the extension.</li>
+        <li><strong>Everything the extension saved in this browser:</strong> uninstall the extension.</li>
+        <li><strong>The PromoFree and Chats lists:</strong> delete them in WhatsApp.</li>
         <li><strong>Your account and all your choices on our server:</strong> email us at the address below from the email address you signed in with. We delete them within 30 days.</li>
       </ul>
       <p>We keep your account and choices until you delete them or ask us to.</p>
 
-      <h2 id="children">9. Children</h2>
+      <h2 id="children">10. Children</h2>
       <p>The extension is not intended for children under 13 and we do not knowingly collect their data.</p>
 
-      <h2 id="changes">10. Changes to this policy</h2>
+      <h2 id="changes">11. Changes to this policy</h2>
       <p>If this policy changes, the “Last updated” date above will change. If the change affects what data is sent to our server, it will also be described in the extension’s release notes.</p>
 
       <section class="contact" aria-labelledby="contact">
@@ -137,13 +146,13 @@
         <p>Questions or deletion requests: <a href="mailto:fuelup.yourtech@gmail.com">fuelup.yourtech@gmail.com</a></p>
       </section>
 
-      <p class="disclaimer">Promo Filter is an independent project and is not affiliated with, endorsed by or sponsored by WhatsApp or Meta.</p>
+      <p class="disclaimer">PromoFree is an independent project and is not affiliated with, endorsed by or sponsored by WhatsApp or Meta.</p>
     </article>
   </main>
 
   <footer class="site-footer">
     <div class="wrap">
-      <span>© 2026 Promo Filter</span>
+      <span>© 2026 PromoFree</span>
       <span><a href="../">Home</a> · <a href="./">Privacy Policy</a> · <a href="mailto:fuelup.yourtech@gmail.com">Contact</a></span>
     </div>
   </footer>

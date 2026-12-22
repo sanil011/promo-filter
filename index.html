@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Promo Filter for WhatsApp Web: sort promotions out of your chats</title>
-  <meta name="description" content="Chrome extension that sorts WhatsApp Web chats into Chats, Groups and Promotions tabs. Move bank offers, spam and business messages out of the way. Your messages never leave your browser.">
-  <meta property="og:title" content="Promo Filter for WhatsApp Web">
+  <title>PromoFree for WhatsApp Web: keep promotions out of your chats</title>
+  <meta name="description" content="Chrome extension that keeps two WhatsApp Web lists, PromoFree and Chats, free of bank offers, spam and business messages. Your messages are read only in your browser.">
+  <meta property="og:title" content="PromoFree for WhatsApp Web">
   <meta property="og:description" content="Personal chats first. Promotions out of the way.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://promofree.fuel-up.in/assets/screenshot-2-promotions.png">
+  <meta property="og:image" content="https://promofree.fuel-up.in/assets/screenshot-1-promofree.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="assets/icon-48.png">
   <link rel="stylesheet" href="assets/styles.css">
@@ -17,7 +17,7 @@
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="./"><img src="assets/icon-48.png" alt="" width="32" height="32">Promo Filter</a>
+      <a class="brand" href="./"><img src="assets/icon-48.png" alt="" width="32" height="32">PromoFree</a>
       <nav class="nav" aria-label="Main">
         <a href="#features">Features</a>
         <a href="#how">How it works</a>
@@ -30,7 +30,7 @@
     <section class="hero wrap">
       <span class="eyebrow">Chrome extension for WhatsApp Web</span>
       <h1>Personal chats first. Promotions out of the way.</h1>
-      <p class="sub">Promo Filter sorts your WhatsApp Web chat list into Chats, Groups and Promotions tabs, so bank offers, KYC reminders and brand messages stop burying the people you talk to.</p>
+      <p class="sub">PromoFree adds two lists to WhatsApp Web and keeps the promotions out of them, so bank offers, KYC reminders and brand messages stop burying the people you talk to. Your lists show up on your phone too.</p>
       <div class="cta">
         <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/promofree/gbgbiplhnfpgbeonnlkhojopkonmgaag" target="_blank" rel="noopener">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14"/></svg>
@@ -38,24 +38,29 @@
         </a>
         <a class="btn btn-ghost" href="privacy/">Read the privacy policy</a>
       </div>
-      <p class="note">Free · Works on web.whatsapp.com in Chrome · Never sends messages for you</p>
-      <img class="shot" src="assets/screenshot-2-promotions.png" width="1280" height="800"
-           alt="WhatsApp Web chat list with a Promotions tab showing business and offer chats">
+      <p class="note">Free · Set up in Chrome, see it on your phone too · Never sends messages for you</p>
+      <img class="shot" src="assets/screenshot-1-promofree.png" width="1280" height="800"
+           alt="WhatsApp Web with the PromoFree list selected, showing people and groups but no promotions">
     </section>
 
     <section id="features" class="section wrap" aria-labelledby="features-h">
       <h2 id="features-h">What it does</h2>
-      <p class="lead">Automatic sorting that you can correct in one click.</p>
+      <p class="lead">Automatic filtering that you can correct in one click.</p>
       <div class="grid">
         <div class="card">
           <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 5h18M6 12h12M10 19h4"/></svg></div>
-          <h3>Three clear tabs</h3>
-          <p>Chats, Groups and Promotions, with counts, right where WhatsApp’s filter chips are.</p>
+          <h3>Two real WhatsApp lists</h3>
+          <p>PromoFree has your people and groups. Chats has one-to-one chats only. Both sit next to “All” in WhatsApp’s own filter bar.</p>
+        </div>
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div>
+          <h3>On your phone too</h3>
+          <p>WhatsApp syncs both lists to its phone app, with nothing to install there. They update while WhatsApp Web is open in your browser.</p>
         </div>
         <div class="card">
           <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m9 12 2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg></div>
-          <h3>Business chats, detected</h3>
-          <p>Verified brands, business accounts and automated offers move to Promotions automatically.</p>
+          <h3>Business chats, left out</h3>
+          <p>Verified brands, business accounts and automated offers are left out automatically. Nothing is deleted: they’re still under “All”.</p>
         </div>
         <div class="card">
           <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9"/><path d="M12 7v5l3 3"/></svg></div>
@@ -65,51 +70,60 @@
         <div class="card">
           <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h10M4 17h7"/><path d="m16 15 2 2 4-4"/></svg></div>
           <h3>Fix it in one click</h3>
-          <p>“Mark as promotion” or “Not a promotion” from the chat’s own menu, with Undo. Your choice always wins.</p>
+          <p>“Mark as promotion” or “Not a promotion” in WhatsApp’s chat menu, with Undo. Your choice always wins.</p>
         </div>
         <div class="card">
           <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 14.5c2.8 0 5 2.2 5 5"/></svg></div>
           <h3>Community spam list</h3>
-          <p>Numbers several users marked as promotions are sorted for everyone, without revealing who marked them.</p>
+          <p>Unsaved numbers that 3 or more users marked as promotions are left out for everyone, without revealing who marked them.</p>
         </div>
         <div class="card">
           <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
           <h3>Private by design</h3>
-          <p>Your messages are read on your computer only and never uploaded. No ads, no analytics, no tracking.</p>
+          <p>Your messages are read only in your browser and never uploaded. No ads, no analytics, no tracking.</p>
         </div>
       </div>
     </section>
 
     <section class="section wrap" aria-labelledby="screens-h">
       <h2 id="screens-h">See it in action</h2>
-      <p class="lead">It matches WhatsApp Web’s look, in light and dark mode.</p>
+      <p class="lead">Your lists, your choices and your settings.</p>
       <div class="gallery">
         <figure>
-          <img src="assets/screenshot-1-chats.png" width="1280" height="800" loading="lazy" alt="Chats tab showing only personal conversations">
-          <figcaption>Chats: only the people you talk to</figcaption>
+          <img src="assets/screenshot-5-phone.png" width="1280" height="800" loading="lazy" alt="WhatsApp on a phone with the PromoFree list selected">
+          <figcaption>The same lists on your phone</figcaption>
         </figure>
         <figure>
-          <img src="assets/screenshot-3-menu.png" width="1280" height="800" loading="lazy" alt="Chat menu with a Not a promotion option">
+          <img src="assets/screenshot-2-chats.png" width="1280" height="800" loading="lazy" alt="The Chats list showing only one-to-one chats">
+          <figcaption>Chats: just people, no groups</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/screenshot-3-menu.png" width="1280" height="800" loading="lazy" alt="WhatsApp’s chat menu with a Mark as promotion option">
           <figcaption>Correct any chat from its menu</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/screenshot-4-popup.png" width="1280" height="800" loading="lazy" alt="PromoFree popup with switches for the filter, smart detection and the Chats list">
+          <figcaption>Switch anything on or off</figcaption>
         </figure>
       </div>
     </section>
 
     <section id="how" class="section wrap" aria-labelledby="how-h">
       <h2 id="how-h">How it works</h2>
-      <p class="lead">Set up in under a minute.</p>
+      <p class="lead">Sign in once, and your lists stay up to date.</p>
       <ol class="steps">
-        <li><a href="https://chromewebstore.google.com/detail/promofree/gbgbiplhnfpgbeonnlkhojopkonmgaag" target="_blank" rel="noopener">Add Promo Filter to Chrome</a> from the Chrome Web Store and click its icon.</li>
+        <li><a href="https://chromewebstore.google.com/detail/promofree/gbgbiplhnfpgbeonnlkhojopkonmgaag" target="_blank" rel="noopener">Add PromoFree to Chrome</a> from the Chrome Web Store and click its icon.</li>
         <li>Sign in with Google, so your choices follow you across devices.</li>
-        <li>Open web.whatsapp.com: your chat list now has Chats, Groups and Promotions tabs.</li>
-        <li>Use a chat’s menu to mark it as a promotion or not. The free version includes 5 marks.</li>
+        <li>Open web.whatsapp.com: PromoFree and Chats appear next to “All” in WhatsApp’s filter bar. Filling them can take a few minutes the first time.</li>
+        <li>Missed one? Open the chat’s menu and mark it as a promotion. The free version includes 5 marks.</li>
       </ol>
+      <p class="lead">PromoFree creates these two lists in your WhatsApp account, and WhatsApp syncs them to your phone. They update while WhatsApp Web is open in your browser. PromoFree never sends messages, and never archives, mutes, blocks or deletes your chats. <a href="privacy/#lists">More about the lists</a></p>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="wrap">
-      <span>© 2026 Promo Filter · Not affiliated with WhatsApp or Meta</span>
+      <span>© 2026 PromoFree · Not affiliated with WhatsApp or Meta</span>
       <span><a href="privacy/">Privacy Policy</a> · <a href="mailto:fuelup.yourtech@gmail.com">Contact</a></span>
     </div>
   </footer>
